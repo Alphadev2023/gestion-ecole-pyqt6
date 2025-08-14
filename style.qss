@@ -1,0 +1,81 @@
+/* style.qss */
+:root { }
+
+/* palette */
+@primary: #2563eb;
+@primary-dark: #6083f5ff;
+@bg: #2956b1ff;
+@panel: #3356a8ff;
+@muted: #193863ff;
+@text: #cc1414ff;
+@good: #22c55e;
+@danger: #ef4444;
+
+/* app */
+QMainWindow {
+  background: red;
+}
+QWidget {
+  color: @text;
+  font-family: "Inter", "Segoe UI", Arial;
+  font-size: 14px;
+}
+QFrame#Sidebar {
+  border-right: 1px solid #496096ff;
+  background: #ffffffff;
+}
+QPushButton#NavBtn {
+  text-align: left;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+QPushButton#NavBtn:hover { background: #5887f7ff }
+QPushButton#NavBtn:checked {
+  background: #2563eb;
+  color: white;
+}
+QLabel#Brand {
+  font-size: 18px;
+  font-weight: 700;
+  color: @text;
+}
+QLabel#Title {
+  font-size: 22px;
+  font-weight: 800;
+  padding: 4px 0 12px 0;
+}
+QLineEdit, QComboBox, QDateEdit {
+  background: #ffffffff;
+  border: 1px solid #3d62b6ff;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+  border-color: #1670f7ff;
+}
+QPushButton {
+  background: #397afcff;
+  border: 0;
+  color: black;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+QPushButton:hover { background: @primary-dark; }
+QPushButton:disabled { background: #2563eb; color: #94a3b8; }
+
+/* Tables */
+QHeaderView::section {
+  background: #bd0000ff;
+  color: white;
+  border: 0;
+  padding: 8px 10px;
+  font-weight: 700;
+}
+QTableWidget {
+  background: #ffffffff;
+  gridline-color: #4a6dbeff;
+  alternate-background-color: #1047ebff;
+}
+QTableWidget::item {
+  selection-color: #fff;
+}
